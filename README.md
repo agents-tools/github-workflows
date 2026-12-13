@@ -76,7 +76,7 @@ publishes them.
 
 ## Calling validation and policy
 
-Swift members such as `agents-tools/core`, `agents-tools/cli` and `skill-cli/cli`
+Swift members such as `agents-tools/agents-core`, `agents-tools/cli` and `skill-cli/cli`
 use the same configuration reference and workflow calls.
 
 Callers run validation once for each pull-request push, once for each push to
